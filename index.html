@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Homem de Ferro | Assista Agora</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Rajdhani:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header__logo">
+            <span class="tech-text">STARK</span> INDUSTRIES
+        </div>
+        <nav class="header__nav">
+            <a href="#sinopse" class="header__link">O Filme</a>
+            <a href="#armaduras" class="header__link">Armaduras</a>
+            <a href="#assinar" class="button button--small">Assinar Agora</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero__content reveal">
+            <h1 class="hero__title-text">HOMEM DE FERRO</h1>
+            <p class="hero__subtitle">Gênio, bilionário, playboy e filantropo.</p>
+            <div class="hero__actions">
+                <button class="button button--primary">▶ Assistir ao Trailer</button>
+                <button class="button button--secondary">+ Minha Lista</button>
+            </div>
+        </div>
+        <div class="hero__fade-bottom"></div>
+    </section>
+
+    <section id="sinopse" class="about">
+        <div class="about__container reveal">
+            <h2 class="section-title">A Origem do <span class="text-highlight">Vingador Blindado</span></h2>
+            <p class="about__text">
+                Após ser gravemente ferido e capturado em território inimigo, o industrialista Tony Stark constrói uma armadura de alta tecnologia para salvar sua vida e escapar. Ao retornar, ele decide usar seu intelecto e recursos para proteger o mundo, tornando-se o Homem de Ferro.
+            </p>
+        </div>
+    </section>
+
+    <section id="armaduras" class="gallery">
+        <h2 class="section-title reveal">Sistemas e <span class="text-highlight">Armaduras</span></h2>
+        <div class="gallery__grid">
+            
+            <div class="card reveal">
+                <img src="https://images.unsplash.com/photo-1611604548018-d56bbd85d681?q=80&w=600&auto=format&fit=crop" alt="Mark I" class="card__img">
+                <div class="card__info">
+                    <h3 class="card__title">A Origem</h3>
+                    <p class="card__desc">A construção da primeira armadura na caverna.</p>
+                </div>
+            </div>
+
+            <div class="card reveal" style="transition-delay: 0.1s;">
+                <img src="https://images.unsplash.com/photo-1608889175123-8ee362201f81?q=80&w=600&auto=format&fit=crop" alt="Mark IV" class="card__img">
+                <div class="card__info">
+                    <h3 class="card__title">Evolução Aérea</h3>
+                    <p class="card__desc">Sistemas de voo aprimorados e propulsores estabilizados.</p>
+                </div>
+            </div>
+
+            <div class="card reveal" style="transition-delay: 0.2s;">
+                <img src="https://images.unsplash.com/photo-1640499900704-b00dd6a1103a?q=80&w=600&auto=format&fit=crop" alt="Repulsor" class="card__img">
+                <div class="card__info">
+                    <h3 class="card__title">Tecnologia Repulsora</h3>
+                    <p class="card__desc">O poder do Reator Arc canalizado para combate.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="header__logo"><span class="tech-text">STARK</span> INDUSTRIES</div>
+        <p class="footer__text">Projeto fictício desenvolvido para entrega de desafio Front-end.</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOnScroll = () => {
+                const windowHeight = window.innerHeight;
+                reveals.forEach(reveal => {
+                    const revealTop = reveal.getBoundingClientRect().top;
+                    if (revealTop < windowHeight - 100) {
+                        reveal.classList.add('active');
+                    }
+                });
+            };
+
+            window.addEventListener('scroll', revealOnScroll);
+            revealOnScroll(); 
+        });
+    </script>
+</body>
+</html>
